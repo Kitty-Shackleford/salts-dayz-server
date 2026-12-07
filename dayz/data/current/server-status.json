@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "server_id": "15580969",
-  "generated_at": "2026-12-07T06:41:45.802Z",
+  "generated_at": "2026-12-07T12:28:26.906Z",
   "status": "started",
   "players": {
     "current": 0,
@@ -10,5 +10,5 @@
   "uptime": {
     "seconds": null
   },
-  "last_status_change": 1796623133
+  "last_status_change": 1796635076
 }
